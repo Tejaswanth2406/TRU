@@ -1,3 +1,5 @@
+<img width="1983" height="793" alt="image" src="https://github.com/user-attachments/assets/c30ebd64-6a5c-4396-9c11-ce745b550a38" />
+
 # Cognitive Physics Engine (CPE)
 
 A next-generation AI cognition system where knowledge behaves like matter, reasoning behaves like dynamics, tools behave like sensory organs, and intelligence emerges from the evolution of a living cognitive field.
